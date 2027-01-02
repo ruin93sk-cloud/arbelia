@@ -1,0 +1,9 @@
+{
+  "schema": 1,
+  "min_build": 0,
+  "recommend_build": 0,
+  "maintenance": {"on": false, "block": false, "ko": "", "en": "", "from": "", "to": ""},
+  "notices": [],
+  "events": [],
+  "event_dates": {}
+}
